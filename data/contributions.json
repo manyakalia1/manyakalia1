@@ -1,8 +1,8 @@
 {
   "username": "manyakalia1",
-  "total_contributions": 222,
-  "current_streak": 99,
-  "longest_streak": 99,
+  "total_contributions": 223,
+  "current_streak": 0,
+  "longest_streak": 100,
   "best_day": {
     "date": "2026-08-23",
     "count": 26
@@ -20,7 +20,8 @@
     "2026-08": 61,
     "2026-09": 52,
     "2026-10": 49,
-    "2026-11": 31
+    "2026-11": 32,
+    "2026-12": 0
   },
   "days": [
     {
@@ -1850,6 +1851,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
